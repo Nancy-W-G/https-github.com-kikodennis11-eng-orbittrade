@@ -1,0 +1,12 @@
+{
+  "name": "binary-options-platform",
+  "version": "1.0.0",
+  "description": "Professional binary options trading platform prototype",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
